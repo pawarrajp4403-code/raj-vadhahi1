@@ -13,7 +13,7 @@ import galleryRitualsImg from './gallery-rituals.jpg';
 export const DEFAULT_WEDDING_CONFIG = {
   couple: {
     groomName: 'Raj',
-    brideName: 'Vahida',
+    brideName: 'Vaidhahi',
     monogram: 'R & V',
     heroHeadline: 'Two Souls, One Beautiful Journey',
     heroSubtext:
@@ -36,12 +36,12 @@ export const DEFAULT_WEDDING_CONFIG = {
       isPlaceholder: true,
     },
     bride: {
-      name: 'Vahida',
+      name: 'Vaidhahi',
       title: 'The Bride',
       subtitle: 'Daughter of [Bride Parents Placeholder]',
       imageUrl: bridePortraitImg,
       caption:
-        'Illustrative AI bridal portrait — replace with Vahida’s personal photograph anytime.',
+        'Illustrative AI bridal portrait — replace with Vaidhahi’s personal photograph anytime.',
       badge: 'AI Illustrative Portrait • Editable',
       isPlaceholder: true,
     },
@@ -56,7 +56,7 @@ export const DEFAULT_WEDDING_CONFIG = {
         era: '[Year / Season Placeholder]',
         title: 'How We Met',
         description:
-          'Editable placeholder: Share the memorable moment Raj and Vahida first crossed paths — a warm conversation, a shared smile, and the start of something timeless.',
+          'Editable placeholder: Share the memorable moment Raj and Vaidhahi first crossed paths — a warm conversation, a shared smile, and the start of something timeless.',
         isPlaceholder: true,
       },
       {
@@ -134,7 +134,7 @@ export const DEFAULT_WEDDING_CONFIG = {
       time: '[Ceremony Time — Editable Placeholder]',
       venue: '[Wedding Venue — Editable Placeholder]',
       description:
-        'The auspicious union of Raj & Vahida amidst timeless rituals, floral garlands, and the warm blessings of our elders.',
+        'The auspicious union of Raj & Vaidhahi amidst timeless rituals, floral garlands, and the warm blessings of our elders.',
       dressCode: 'Traditional Silk Sarees, Lehengas & Bandhgalas',
       icon: 'flame',
       isPlaceholder: true,
@@ -147,7 +147,7 @@ export const DEFAULT_WEDDING_CONFIG = {
       time: '[Reception Time — Editable Placeholder]',
       venue: '[Reception Ballroom — Editable Placeholder]',
       description:
-        'An elegant evening banquet welcoming Raj & Vahida as newlyweds with fine dining, warm toasts, and timeless memories.',
+        'An elegant evening banquet welcoming Raj & Vaidhahi as newlyweds with fine dining, warm toasts, and timeless memories.',
       dressCode: 'Evening Couture & Royal Formals',
       icon: 'crown',
       isPlaceholder: true,
@@ -188,7 +188,7 @@ export const DEFAULT_WEDDING_CONFIG = {
     },
     brideFamily: {
       heading: "Bride's Family",
-      subheading: 'Blessings from Vahida’s Family',
+      subheading: 'Blessings from Vaidhahi’s Family',
       fatherName: "[Father's Name — Editable Placeholder]",
       motherName: "[Mother's Name — Editable Placeholder]",
       members: [
@@ -242,7 +242,7 @@ export const DEFAULT_WEDDING_CONFIG = {
 
   closing: {
     signOff: 'With Love,',
-    coupleLine: 'RAJ ❤️ VAHIDA',
+    coupleLine: 'RAJ ❤️ VAIDHAHI',
     thankYouText: 'Thank You For Being A Part Of Our Special Journey.',
   },
 };
